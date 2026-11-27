@@ -1,10 +1,10 @@
 # Pharmaceutical Supply Chain: Probabilistic Demand Forecasting & Stochastic Safety-Stock Optimization
 
-![Python](https://shields.io)(https://python.org)
-![SQL](https://shields.io)(https://sql.org)
-![Statsmodels](https://shields.io)(https://statsmodels.org)
-![SciPy](https://shields.io)(https://scipy.org)
-![License: MIT](https://shields.io)(https://license.org)
+![Python](https://shields.io)
+![SQL](https://shields.io)
+![Statsmodels](https://shields.io)
+![SciPy](https://shields.io)
+![License: MIT](https://shields.io)
 
 ## 📌 Project Overview
 Traditional pharmacy inventory systems rely on static reorder thresholds and deterministic lead-time averages, leaving supply chains vulnerable to stockouts during seasonal surges or supplier delays. Extending the inventory architecture of my **MediStock** capstone project, this study builds an end-to-end **SQL, probabilistic time-series forecasting, and Monte Carlo inventory optimization pipeline** across ATC anatomical drug categories (`2014–2019`, `2,106` daily POS records / `301` complete weeks).
