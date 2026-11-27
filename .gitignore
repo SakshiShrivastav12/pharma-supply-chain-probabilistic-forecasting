@@ -1,0 +1,32 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw Datasets (Keep data/processed/ and reports/figures/ tracked)
+data/raw/*.csv
+data/raw/*.xlsx
+*.db
+*.sqlite
+
+# Environment Variables & Secrets
+.env
+.env.local
+
+# IDE & OS Specific Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
